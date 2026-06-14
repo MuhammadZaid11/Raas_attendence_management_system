@@ -1,0 +1,43 @@
+/* assets/css/style.css */
+body {
+    background-color: #f4f6f9;
+}
+
+.sidebar {
+    transition: all 0.3s;
+    z-index: 1000;
+}
+
+.nav-link {
+    font-weight: 500;
+}
+
+.nav-link.active {
+    background-color: #0d6efd !important;
+}
+
+.card {
+    box-shadow: 0 0 1px rgba(0,0,0,.125), 0 1px 3px rgba(0,0,0,.2);
+    margin-bottom: 1rem;
+}
+
+/* Make sure the main content is offset by the sidebar width */
+.main-content {
+    margin-left: 250px;
+    padding: 20px;
+}
+
+@media (max-width: 768px) {
+    .sidebar {
+        margin-left: -250px;
+    }
+    .sidebar.active {
+        margin-left: 0;
+    }
+    .main-content {
+        margin-left: 0;
+    }
+    .navbar {
+        margin-left: 0 !important;
+    }
+}

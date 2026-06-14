@@ -1,0 +1,21 @@
+===============================================
+LOGIN ISSUE - INSTANT FIX
+===============================================
+
+WHAT TO DO:
+1. Open this URL: http://localhost/system/batch_fix_paths.php
+2. Wait for it to finish (it will say "Fixed X files!")
+3. Go to: http://localhost/system/
+4. Login with:
+   Username: admin
+   Password: admin123
+
+DONE! 
+
+If it doesn't work, try:
+http://localhost/system/setup.php
+
+===============================================
+The problem was Windows file path handling.
+The batch fix script automatically fixes it.
+===============================================
